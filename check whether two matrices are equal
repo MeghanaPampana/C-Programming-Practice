@@ -1,0 +1,46 @@
+/* Write a C program to check whether two matrices are equal */
+#include <stdio.h>
+#define SIZE 100
+void main()
+{
+    int a[SIZE][SIZE], b[SIZE][SIZE];
+    int r, c, i, j, flag = 0;
+    printf("Enter matrix size: ");
+    scanf("%d %d", &r, &c);
+    printf("Enter matrix1 elements: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+    printf("Enter matrix2 elements: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    } 
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            if(a[i][j] != b[i][j])
+            {
+                flag++;
+            }
+        }
+    }
+    if(flag == 0)
+    {
+        printf("Matrices are equal");
+    }
+    else 
+    {
+        printf("Matrices are not equal");
+    }
+}
+
+
