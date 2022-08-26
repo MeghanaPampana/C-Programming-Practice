@@ -1,0 +1,42 @@
+/*9. Write a C program to add two matrices using pointers. */
+#include <stdio.h>
+#define SIZE 100
+void main()
+{
+    int a[SIZE][SIZE], b[SIZE][SIZE], *ptr1, *ptr2, r, c, i, j;
+    ptr1 = a;
+    ptr2 = b;
+    printf("Enter matrix size: ");
+    scanf("%d %d", &r, &c);
+    printf("Enter matrix1 elements: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", ptr1);
+            ptr1++;
+        }
+    }
+    printf("Enter matrix2 elements: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", ptr2);
+            ptr2++;
+        }
+    }
+    ptr1 = a;
+    ptr2 = b;
+    printf("Addition of matrix1 and matrix2: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            printf("%d ", (*ptr1 + *ptr2));
+            ptr1++;
+            ptr2++;
+        }
+    }
+}
+
