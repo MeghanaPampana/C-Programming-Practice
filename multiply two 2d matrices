@@ -1,0 +1,68 @@
+/* Write a C program to multiply two matries */
+#include <stdio.h>
+#define SIZE 10
+void main()
+{
+    int r1, r2, c1, c2, m1[SIZE][SIZE], m2[SIZE][SIZE], res[SIZE][SIZE], i, j, k;
+    printf("Enter matrix1 size: ");
+    scanf("%d %d", &r1, &c1);
+    printf("Enter matrix2 size: ");
+    scanf("%d %d", &r2, &c2);
+    if(c1 != r2)
+        printf("Matrices can't be multiplied ");
+    else
+    {
+        printf("Enter matrix1 elements: ");
+        for(i = 0; i < r1; i++)
+        {
+            for(j = 0; j < c1; j++)
+            {
+                scanf("%d", &m1[i][j]);
+            }
+        }
+        printf("Enter matrix2 elements: ");
+        for(i = 0; i < r2; i++)
+        {
+            for(j = 0; j < c2; j++)
+            {
+                scanf("%d", &m2[i][j]);
+            }
+        }
+        printf("Matrix1 elements: ");
+        for(i = 0; i < r1; i++)
+        {
+            for(j = 0; j < c1; j++)
+            {
+                printf("%d ", m1[i][j]);
+            }
+        }
+        printf("\nMatrix2 elements: ");
+        for(i = 0; i < r2; i++)
+        {
+            for(j = 0; j < c2; j++)
+            {
+                printf("%d ", m2[i][j]);
+            }
+        }
+        for(i = 0; i < r1; i++)
+        {
+            for(j = 0; j < c2; j++)
+            {
+                res[i][j] = 0;
+                for(k = 0; k < c1; k++)    
+                {    
+                    res[i][j] += m1[i][k] * m2[k][j];    
+                } 
+            }
+        }
+        printf("\nResult: ");
+        for(i = 0; i < r1; i++)
+        {
+            for(j = 0; j < c2; j++)
+            {
+                printf("%d ", res[i][j]);
+            }
+        }
+    }
+}
+
