@@ -1,0 +1,28 @@
+/* 3. Write a C program to find maximum and minimum between two numbers using 
+functions.*/
+#include <stdio.h>
+void max_min(int n1, int n2);
+
+void main()
+{
+    int num1, num2;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &num1, &num2);
+    max_min(num1, num2);
+}
+
+void max_min(int n1, int n2)
+{
+    int max, min;
+    if(n1 > n2)
+    {
+        max = n1;
+        min = n2;
+    }
+    else
+    {
+        max = n2;
+        min = n1;
+    }
+    printf("Max: %d\nMin: %d\n", max, min);
+}
