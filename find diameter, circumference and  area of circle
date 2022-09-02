@@ -1,0 +1,19 @@
+/* 2. Write a C program to find diameter, circumference and 
+area of circle using functions.*/
+#include <stdio.h>
+void cir(float r);
+
+void main()
+{
+    float radius;
+    printf("Enter radius of circle: ");
+    scanf("%f", &radius);
+    cir(radius);
+}
+
+void cir(float r)
+{
+    float pi = 3.14;
+    printf("Diameter = %.2f\nCircumference = %.2f\nArea = %.2f\n", 2 * r,
+    2 * pi * r, pi * r * r);
+}
