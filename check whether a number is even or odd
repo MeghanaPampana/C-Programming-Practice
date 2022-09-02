@@ -1,0 +1,20 @@
+/* 4. Write a C program to check whether a number is even or odd using
+functions.*/
+#include <stdio.h>
+void even_odd(int num);
+
+void main()
+{
+    int n;
+    printf("Enter number: ");
+    scanf("%d", &n);
+    even_odd(n);
+}
+
+void even_odd(int num)
+{
+    if(num % 2 == 0)
+        printf("%d is even.\n", num);
+    else
+        printf("%d is odd.\n", num);
+}
