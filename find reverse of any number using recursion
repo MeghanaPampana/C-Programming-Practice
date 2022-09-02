@@ -2,22 +2,21 @@
 #include <stdio.h>
 #include <math.h>
 #include <stdlib.h>
-int rev(int n) //563 30+60
+int rev(int n) 
 {
     int count = log10(n);
     if(n == 0)
         return 0;
     while(n > 0)
     {
-        return (n % 10) * pow(10, count) + rev(n / 10);
+        return ((n % 10) * pow(10, count)) + rev(n / 10);
     }
 }
 void main()
 {
-    int num, reverse;
+    int num;
     printf("Enter number: ");
     scanf("%d", &num);
     num = abs(num);
-    reverse = rev(num);
-    printf("Reverse of %d: %d\n", num, reverse);
+    printf("Reverse of %d: %d\n", num, rev(num));
 }
