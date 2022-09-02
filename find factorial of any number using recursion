@@ -18,6 +18,6 @@ void main()
             x = 1;
         else
             x = facto(num);
-        printf("Factorial of %d = %d\n", num, x);
+        printf("%d! = %d\n", num, x);
     }
 }
