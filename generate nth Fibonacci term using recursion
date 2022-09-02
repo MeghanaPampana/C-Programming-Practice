@@ -11,9 +11,8 @@ int fib(int x)
 }
 void main()
 {
-    int n, val;
+    int n;
     printf("Enter n value: ");
     scanf("%d", &n);
-    val = fib(n);
-    printf("nth Fibonacci term = %d\n", val);
+    printf("nth Fibonacci term = %d\n", fib(n));
 }
