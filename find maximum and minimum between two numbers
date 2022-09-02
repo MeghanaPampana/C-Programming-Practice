@@ -14,15 +14,8 @@ void main()
 void max_min(int n1, int n2)
 {
     int max, min;
-    if(n1 > n2)
-    {
-        max = n1;
-        min = n2;
-    }
-    else
-    {
-        max = n2;
-        min = n1;
-    }
+    max = (n1 > n2) ? n1 : n2;
+    min = (n1 < n2) ? n1 : n2;
+    
     printf("Max: %d\nMin: %d\n", max, min);
 }
