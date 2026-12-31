@@ -1,0 +1,16 @@
+/* 1. Write a C program to find cube of any number using function.*/
+#include <stdio.h>
+int cube(int num);
+
+void main()
+{
+    int n;
+    printf("Enter number: ");
+    scanf("%d", &n);
+    cube(n);
+}
+
+int cube(int num)
+{
+    printf("Cube of %d = %d ", num, num * num * num);
+}
