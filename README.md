@@ -1,65 +1,65 @@
 # C Programming Practice
 
-A collection of C programming exercises and problem solutions covering fundamental programming concepts and problem-solving techniques.
+A collection of C programming exercises and solutions developed while learning and practising the C programming language. This repository is for revisiting few programming concepts.
 
 ## Topics Covered
 
-### 1. Basics
-- Variables and data types
-- Input and output operations
-- Operators and expressions
-- Basic mathematical programs
-
-### 2. Control Statements
-- Conditional statements (`if`, `if-else`, `switch`)
-- Iterative statements (`for`, `while`, `do-while`)
-- Pattern printing
-- Loop-based problem solving
-
-### 3. Arrays and Strings
-- Array traversal and manipulation
-- Searching and sorting
-- Matrix operations
-- String manipulation
-
-### 4. Functions and Pointers
+### 1. Functions and Recursion
 - User-defined functions
-- Recursion
-- Pointer fundamentals
-- Pointer-based operations
+- Finding maximum and minimum values
+- Mathematical calculations
+- Factorial using recursion
+- Fibonacci series using recursion
+- Reversing a number using recursion
+- Sum of digits using recursion
+
+### 2. Matrices
+- Addition and subtraction of matrices
+- Multiplication of matrices
+- Checking whether two matrices are equal
+- Sum of main diagonal elements
+- Sum of individual rows and columns
+- Accessing two-dimensional arrays
+
+### 3. Pointers
+- Declaring, initializing, and using pointers
+- Adding numbers using pointers
+- Swapping two numbers
+- Pointer-based operations and problem-solving exercises
 
 ## Repository Structure
 
 ```text
 C-Programming-Practice/
-├── 01_Basics/
-├── 02_Control_Statements/
-├── 03_Arrays_and_Strings/
-├── 04_Functions_and_Pointers/
-├── README.md
-└── .gitignore
+├── 01_Functions and Recursion/
+├── 02_Matrices/
+├── 03_Pointers/
+└── README.md
 ```
 
-## Running the Programs
+## How to Run
 
-Compile individual C programs using GCC:
+Programs can be compiled and executed using GCC.
+
+**Compile:**
 
 ```bash
 gcc filename.c -o output
+```
+
+**Run on Linux/macOS:**
+
+```bash
 ./output
 ```
 
-On Windows:
+**Run on Windows:**
 
 ```bash
-gcc filename.c -o output.exe
 output.exe
 ```
 
-## Requirements
-- C compiler (GCC recommended)
-- Any code editor or IDE
-
-## Purpose
-
-This repository serves as a reference for practicing C programming, strengthening logical thinking, and developing problem-solving skills.
+## Tools Used
+- C Programming Language
+- GCC Compiler
+- Visual Studio Code
