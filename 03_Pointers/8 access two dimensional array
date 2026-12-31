@@ -1,0 +1,30 @@
+/*8. Write a C program to access two dimensional array using pointers.*/
+#include <stdio.h>
+#define SIZE 100
+void main()
+{
+    int a[SIZE][SIZE], *ptr, r, c, i, j;
+    ptr = a;
+    printf("Enter array size: ");
+    scanf("%d %d", &r, &c);
+    printf("Enter array elements: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            scanf("%d", ptr);
+            ptr++;
+        }
+    }
+    ptr = a;
+    printf("Array elements are: ");
+    for(i = 0; i < r; i++)
+    {
+        for(j = 0; j < c; j++)
+        {
+            printf("%d ", *ptr);
+            ptr++;
+        }
+    }
+}
+

@@ -1,0 +1,17 @@
+/*11. Write a C program to find length of string using pointers.*/
+#include <stdio.h>
+#include <string.h>
+void main()
+{
+    char s[100];
+    int *ptr, *ptr2, i;
+    printf("Enter string: ");
+    gets(s);
+    ptr = s;
+    ptr2 = s;
+    for(i = 0; s[i] != '\0'; i++)
+    {
+        ptr2++;
+    }
+    printf("Length of string: %d\n", (ptr2 - ptr));
+}

@@ -1,0 +1,26 @@
+/*6. Write a C program to reverse an array using pointers. */
+#include <stdio.h>
+#define SIZE 100
+void main()
+{
+    int a[SIZE], *ptr, n, i;
+    ptr = &a[0];
+    printf("Enter array size: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", (ptr + i));
+    }
+    printf("Array elements are: ");
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", *(ptr + i));
+    }
+    printf("\nReverse array elements are: ");
+    for(i = n - 1; i >= 0; i--)
+    {
+        printf("%d ", *(ptr + i));
+    }
+}
+

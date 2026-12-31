@@ -1,0 +1,30 @@
+/*7. Write a C program to search an element in array using pointers. */
+#include <stdio.h>
+#define SIZE 100
+void main()
+{
+    int a[SIZE], *ptr, n, i, find;
+    ptr = &a[0];
+    printf("Enter array size: ");
+    scanf("%d", &n);
+    printf("Enter array elements: ");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", (ptr + i));
+    }
+    printf("Array elements are: ");
+    for(i = 0; i < n; i++)
+    {
+        printf("%d ", *(ptr + i));
+    }
+    printf("\nEnter element to search: ");
+    scanf("%d", &find);
+    for(i = 0; i < n; i++)
+    {
+        if(a[i] == find)
+        {
+            printf("Index of %d: %d", *(ptr + i), i);
+        }
+    }
+}
+
